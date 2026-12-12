@@ -1,0 +1,6 @@
+quantity,value
+Prevalence pi = P(TARGET=1),0.08072675917624049
+Imbalance ratio (0:1),11.38746619094205
+Accuracy of 'always predict 0' = 1 - pi,0.9192732408237595
+Recall of that rule,0.0
+ROC-AUC of that rule,0.5

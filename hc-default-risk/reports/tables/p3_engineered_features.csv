@@ -1,0 +1,13 @@
+feature,corr_with_target,univariate_AUC,|AUC-0.5|,missing_pct,rationale
+EXT_SOURCE_MEAN,-0.21974814090726483,0.28512803661448544,0.21487196338551456,0.05760555986564898,Aggregation of three external credit scores: reduces noise of single scores.
+EXT_SOURCE_GEOMEAN,-0.21606144131609994,0.287690099957969,0.21230990004203099,0.05760555986564898,Geometric mean of external scores: penalises any single very low score (interaction-like).
+EXT_SOURCE_MIN,-0.18300394089826408,0.3111024597403824,0.18889754025961758,0.05760555986564898,Worst external score: a single bad bureau signal is a strong red flag.
+CREDIT_GOODS_RATIO,0.07169418260404925,0.5708027513158741,0.0708027513158741,0.08919570559842421,"Credit / goods price: >1 means fees or insurance are financed, ~ no down payment."
+EMPLOYED_AGE_RATIO,-0.06718722024825113,0.4308355753262553,0.06916442467374467,17.940415410416385,Share of life spent in current job: employment stability normalised by age.
+ID_AGE_GAP_YEARS,-0.06362345912377372,0.43427094131092214,0.06572905868907786,0.0,Age at which ID was last published: recent re-issue can signal identity problems.
+CREDIT_TERM,0.011838134468182557,0.5314905112787742,0.031490511278774225,0.004181048699926135,Annuity / credit = inverse loan length; short terms mean heavier instalments.
+ANNUITY_INCOME_RATIO,0.016028761099467905,0.5213043857502756,0.0213043857502756,0.004181048699926135,"Instalment as a share of income (payment-to-income, PTI): affordability stress."
+INCOME_PER_PERSON,-0.004481240996543984,0.4815335129386252,0.018466487061374826,0.0009291219333169189,Income per family member: true disposable income after dependants.
+BUREAU_ENQ_TOTAL,0.013090342078899113,0.515003129602935,0.01500312960293504,13.555889007093846,Total credit-bureau enquiries in the last year: credit-seeking behaviour.
+DOC_COUNT,0.018594658877721167,0.511733419246022,0.011733419246022003,0.0,Number of documents supplied: aggregation of 20 sparse FLAG_DOCUMENT_* columns.
+CREDIT_INCOME_RATIO,-0.006240776511262139,0.4999896558465932,1.0344153406782741e-05,0.0,Loan size relative to yearly income: classic leverage / debt-burden measure.

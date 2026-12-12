@@ -1,0 +1,3 @@
+file,expected_shape,received_shape,match
+application_train.csv,"(307511, 122)","(307511, 122)",True
+application_test.csv,"(48744, 121)","(48744, 121)",True

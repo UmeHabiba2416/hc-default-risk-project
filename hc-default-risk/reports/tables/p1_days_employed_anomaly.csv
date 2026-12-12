@@ -1,0 +1,2 @@
+n_sentinel_rows,pct_rows,default_rate_sentinel,default_rate_other,income_type_of_sentinel_rows
+38618,17.940415410416385,0.05388678854420219,0.08659469313118846,"{'Pensioner': 38600, 'Unemployed': 18}"

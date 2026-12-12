@@ -1,0 +1,14 @@
+{
+ "n_features_raw": 84,
+ "n_features_processed": 130,
+ "n_missing_flags": 20,
+ "n_ohe": 96,
+ "input_columns_per_block": {
+  "num": 46,
+  "miss": 46,
+  "bin": 23,
+  "ohe_mode": 10,
+  "ohe_miss": 3,
+  "te": 2
+ }
+}

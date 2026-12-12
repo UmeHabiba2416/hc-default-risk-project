@@ -1,0 +1,13 @@
+{
+  "members": ["Ume Habiba", "Nouman Hadier"],
+  "note": "Draft split - edit so it matches who actually did what, then run: python -m src.build_report",
+  "rows": [
+    ["Phase 1 - Data cleaning (audit, missing taxonomy, anomalies, split)", "Ume Habiba", "Nouman Hadier"],
+    ["Phase 2 - EDA & statistical testing", "Nouman Hadier", "Ume Habiba"],
+    ["Phase 3 - Feature engineering & preprocessing pipeline", "Ume Habiba", "Nouman Hadier"],
+    ["Phase 4 - Modeling (OLS diagnostic, LR suite, trees)", "Nouman Hadier", "Ume Habiba"],
+    ["Phase 5 - Evaluation, thresholds, odds ratios, error analysis", "Ume Habiba", "Nouman Hadier"],
+    ["Phase 6 - GitHub repo, README, report, slides", "Both", "Both"]
+  ],
+  "columns": ["Component", "Lead", "Reviewer / co-author"]
+}

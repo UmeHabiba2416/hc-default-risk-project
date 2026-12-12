@@ -1,0 +1,19 @@
+{
+ "train_pct_below_0": 11.930854745722556,
+ "train_pct_above_1": 0.0,
+ "test_pct_below_0": 11.78268692956403,
+ "test_pct_above_1": 0.0,
+ "min_pred": -0.19505207240581512,
+ "max_pred": 0.3676874041557312,
+ "breusch_pagan_LM": 12566.242532025508,
+ "breusch_pagan_p": 0.0,
+ "income_coef_full": 0.0005210318285010086,
+ "income_coef_drop_max": -0.0005884875037858517,
+ "income_coef_drop_top10": -0.0006147664732069037,
+ "income_coef_log_full": -0.005598950841349377,
+ "income_coef_log_drop_top10": -0.005883174690436428,
+ "income_coef_pct_change_top10_raw": -217.99019552712676,
+ "income_coef_pct_change_top10_log": 5.076376934549964,
+ "max_cooks_distance": 5.42217271049045,
+ "max_income_raw": 117000000.0
+}
